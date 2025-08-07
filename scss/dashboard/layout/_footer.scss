@@ -1,0 +1,109 @@
+.footer-nav {
+    @media(max-width: theme('breakpoints.sm', 'value')) {
+        margin-bottom: .5rem;
+    }
+
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-start;
+
+        @media(max-width: theme('breakpoints.sm', 'value')) {
+            & {
+                justify-content: center;
+            }
+        }
+
+        li {
+            margin-#{theme('direction.right','value')}: .75rem;
+            padding-#{theme('direction.right','value')}: .75rem;
+
+            &:last-child {
+                margin-#{theme('direction.right','value')}: 0rem;
+                padding-#{theme('direction.right','value')}: 0rem;
+            }
+
+            @media(max-width: theme('breakpoints.sm', 'value')) {
+                margin-#{theme('direction.right','value')}: .5rem;
+                padding-#{theme('direction.right','value')}: .5rem;
+            }
+
+            position: relative;
+
+            &:after {
+                content: "";
+                position: absolute;
+                height: 12px;
+                width: 1px;
+                background: theme('color.gray.400');
+                #{theme('direction.right','value')}: 0;
+                top: 3px;
+            }
+
+            &:last-child {
+                &::after {
+                    content: none;
+                }
+            }
+
+            a {
+                font-size: 0.9rem;
+                color: #666;
+            }
+        }
+    }
+}
+
+.page__footer {
+
+    // display: flex;
+    // align-items: center;
+    @media(max-width: theme('breakpoints.md', 'value')) {
+        // flex-direction: column;
+        text-align: center;
+    }
+
+    p {
+        margin-bottom: 0;
+        margin-#{theme('direction.left','value')}: auto;
+        font-size: 0.9rem;
+        color: #666;
+
+        a {
+            color: #666;
+            text-decoration: underline;
+        }
+
+        @media(max-width: theme('breakpoints.sm', 'value')) {
+            margin-#{theme('direction.left','value')}: unset;
+            text-align: center !important;
+        }
+    }
+}
+
+.lessons.view {
+
+    $page: "page";
+
+    .#{$page} {
+        &__footer {
+            padding-#{theme('direction.left','value')}: 2.5rem;
+            padding-#{theme('direction.right','value')}: 2.5rem;
+        }
+    }
+
+}
+
+.classes.view {
+
+    $page: "page";
+
+    .#{$page} {
+        &__footer {
+            padding-#{theme('direction.left','value')}: 2.5rem;
+            padding-#{theme('direction.right','value')}: 2.5rem;
+        }
+    }
+
+}

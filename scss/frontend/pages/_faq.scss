@@ -1,0 +1,290 @@
+.panel-nav {
+    display: flex;
+    justify-content: center;
+
+    @media(max-width: theme('breakpoints.xl', 'value')) {
+        justify-content: flex-start;
+        overflow: auto;
+    }
+
+    ul {
+        display: flex;
+        align-items: center;
+
+        li {
+            padding: 0 1.2rem;
+
+            a {
+                text-transform: uppercase;
+                color: inherit;
+                height: 60px;
+                align-items: center;
+                display: flex;
+                line-height: 1;
+                color: theme('color.gray.500');
+
+
+                @media(max-width: theme('breakpoints.xl', 'value')) {
+                    & {
+                        white-space: nowrap;
+                    }
+                }
+
+            }
+        }
+
+        .is--active {
+            a {
+                border-bottom: 2px solid theme('color.primary');
+                color: theme('color.primary');
+                font-weight: bold;
+            }
+        }
+    }
+}
+
+.faq-row.faq-cover {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.search-panel {
+    position: relative;
+    width: 100%;
+    margin-bottom: 3rem;
+
+    .icon {
+        z-index: 1;
+        top: 50%;
+        transform: translateY(-50%);
+        #{theme('direction.left','value')}: 30px;
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        fill: theme('color.gray.600');
+
+        @media(max-width: theme('breakpoints.md', 'value')) {
+            width: 18px;
+            height: 18px;
+            #{theme('direction.left','value')}: 13px;
+        }
+    }
+
+    input[type="text"] {
+        border-radius: theme('radius.1');
+        height: 80px;
+        padding-#{theme('direction.left','value')}: 5rem;
+        padding-#{theme('direction.right','value')}: 4rem;
+        position: relative;
+        border: 1px solid theme('color.gray.200');
+
+        @media(max-width: theme('breakpoints.md', 'value')) {
+            height: 60px;
+            padding-#{theme('direction.left','value')}: 3rem;
+            padding-#{theme('direction.right','value')}: 1.5rem;
+        }
+    }
+
+    @media(max-width: theme('breakpoints.lg', 'value')) {
+        margin-bottom: 1.5rem;
+    }
+}
+
+.faq-container {
+    border-top: 1px solid theme('color.gray.200');
+
+    .faq-row {
+        background: #fff;
+        border-bottom: 1px solid theme('color.gray.200');
+        position: relative;
+        counter-increment: counter-inc;
+
+        .faq-title {
+            padding: calc(clamp(1rem, 1.019vw + 0.745rem, 2.143rem));
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            position: relative;
+            border: none;
+            background-color: transparent;
+            width: 100%;
+            text-align: #{theme('direction.left','value')};
+
+            h5 {
+                font-size: calc(clamp(1.143rem, 0.51vw + 1.015rem, 1.714rem));
+                position: relative;
+                display: flex;
+                align-items: center;
+                gap: calc(clamp(1rem, 0.892vw + 0.777rem, 2rem));
+
+                &::before {
+                    --size: calc(clamp(2.857rem, 0.637vw + 2.698rem, 3.571rem));
+                    content: "Q";
+                    font-size: calc(clamp(1.429rem, 0.764vw + 1.237rem, 2.286rem));
+                    margin-#{theme('direction.right','value')}: .25rem;
+                    width: var(--size);
+                    height: var(--size);
+                    flex: 0 0 var(--size);
+                    border-radius: 50%;
+                    color: theme('color.primary');
+                    border: 1px solid currentColor;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-weight: 300;
+
+                    @media(max-width: theme('breakpoints.xl', 'value')) {
+                        display: none;
+                    }
+                }
+
+                @media(max-width: theme('breakpoints.md', 'value')) {
+                    font-size: 1.1rem;
+                    line-height: 1.6rem;
+                }
+            }
+
+            &::after {
+                content: "";
+                display: block;
+                height: 32px;
+                width: 32px;
+                flex: 0 0 32px;
+                background: transparent;
+                transition: all 0.3s;
+                background-color: #393737;
+                color: #fff;
+                border-radius: 50%;
+                background-size: 20px 20px;
+                background-image: url('/images/arrow-down-icon.svg');
+                background-repeat: no-repeat;
+                background-position: center;
+            }
+
+            &[aria-expanded="true"] {
+                &::after {
+                    transform: rotate(-180deg);
+                }
+
+                &::before {
+                    border-color: theme('color.primary');
+                    transform: rotate(-135deg);
+                }
+
+                // h5 {
+                //     color: theme('color.primary');
+                // }
+            }
+
+        }
+
+        .faq-answer {
+            border-top: 1px solid theme('color.gray.200');
+            padding: calc(clamp(1.143rem, 0.892vw + 0.92rem, 2.143rem));
+            background-color: #F5F6F9;
+            display: flex;
+            gap: calc(clamp(1rem, 0.892vw + 0.777rem, 2rem));
+
+            &::before {
+                --size: calc(clamp(2.857rem, 0.637vw + 2.698rem, 3.571rem));
+                content: "A";
+                font-size: calc(clamp(1.429rem, 0.764vw + 1.237rem, 2.286rem));
+                margin-#{theme('direction.right','value')}: .25rem;
+                width: var(--size);
+                height: var(--size);
+                flex: 0 0 var(--size);
+                border-radius: 50%;
+                background-color: theme('color.primary');
+                color: theme('color.primary-inverse');
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 300;
+
+                @media(max-width: theme('breakpoints.xl', 'value')) {
+                    display: none;
+                }
+            }
+
+            font-size: calc(clamp(1rem, 0.255vw + 0.936rem, 1.286rem));
+
+            p {
+                margin-bottom: 0;
+
+                +p {
+                    margin-top: 1.25rem;
+                }
+            }
+        }
+
+        .faq__target {
+            position: relative;
+
+            &::before {
+                content: "";
+                width: 15px;
+                height: 15px;
+                border-bottom: 1px solid #ddd;
+                border-left: 1px solid #ddd;
+                transform: rotate(-45deg);
+                display: block;
+                position: absolute;
+                background-color: #fff;
+                top: -6px;
+                #{theme('direction.left','value')}: 3.25rem;
+            }
+
+        }
+    }
+
+}
+
+.contact-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 920px;
+    margin: 0 auto;
+
+    @media(max-width: theme('breakpoints.sm', 'value')) {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact__content {
+        h3 {
+            font-size: theme('font.size.h3');
+            color: theme('color.dark');
+            margin-bottom: .5rem;
+        }
+
+        p {
+            font-size: theme('font.size.h5');
+            margin-bottom: 0;
+
+            @media(max-width: theme('breakpoints.md', 'value')) {
+                font-size: 1.1rem;
+            }
+        }
+
+        @media(max-width: theme('breakpoints.sm', 'value')) {
+            text-align: center;
+        }
+
+        @media(max-width: theme('breakpoints.md', 'value')) {
+            margin-bottom: 1.5rem;
+        }
+    }
+
+    .btn {
+        width: 159px;
+    }
+}
+
+.tabs-wrapper {
+    overflow: auto;
+}

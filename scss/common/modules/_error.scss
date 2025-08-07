@@ -1,0 +1,70 @@
+$error: "error";
+
+.#{$error} {
+
+    &__media {
+
+        @media(min-width: theme('breakpoints.lg', 'value')) {
+            text-align: center;
+        }
+
+        img {
+            margin: 0 auto;
+
+            @media(max-width: theme('breakpoints.md', 'value')) {
+                margin-bottom: 2rem;
+                max-width: 150px;
+            }
+        }
+    }
+
+    &__content {
+        h3 {
+            color: theme('color.dark');
+            font-weight: theme('font.weight.bold');
+            font-size: theme('font.size.xxxl');
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: theme('font.size.h5');
+            color: theme('color.dark');
+            margin-bottom: 3.5rem;
+        }
+
+        .list-group {
+            margin-bottom: 3.5rem;
+        }
+    }
+}
+
+
+
+$list__group: "list-group";
+
+.#{$list__group} {
+    &--line {
+        .#{$list__group} {
+            &--item {
+                position: relative;
+                padding-#{theme('direction.left', 'value')}: 2.5rem;
+                font-size: theme('font.size.medium');
+
+                &::before {
+                    content: '';
+                    width: 16px;
+                    height: 2px;
+                    background-color: theme('color.primary');
+                    display: block;
+                    position: absolute;
+                    top: 20px;
+                    #{theme('direction.left', 'value')}: 0;
+                }
+            }
+        }
+    }
+
+    &--item {
+        line-height: 40px;
+    }
+}

@@ -1,0 +1,871 @@
+.filter--group {
+    .filter--search {
+
+        @media(min-width: theme('breakpoints.xl', 'value')) {
+            width: calc(100% - 200px);
+        }
+
+        @media(min-width: theme('breakpoints.md', 'value')) and (max-width: theme('breakpoints.xl', 'value')) {
+            width: calc(100% - 21%);
+        }
+
+        @media(min-width: theme('breakpoints.xl', 'value')) and (max-width: theme('breakpoints.xxxl', 'value')) {
+            width: calc(100% - 20%);
+        }
+
+        .filter__head {
+            max-width: unset;
+            min-width: unset;
+        }
+    }
+}
+
+.group__list {
+    .card {
+        background-color: #fff;
+        margin-bottom: 4.5rem;
+
+        &:hover {
+            box-shadow: 0px 7px 10px rgba(0, 0, 0, 0.10);
+
+            .card__row--action {
+                box-shadow: 0 7px 10px rgba(0, 0, 0, 0.10);
+                z-index: 1;
+
+                &::before {
+                    opacity: 1;
+                }
+            }
+        }
+
+        .card__head {
+            h3 {
+                color: theme('color.dark');
+            }
+        }
+    }
+}
+
+.group-cover {
+    .sorting__head {
+        flex-direction: row;
+
+        .sorting__title {
+            b {
+                border-bottom: none;
+            }
+        }
+
+        .sorting__box {
+            width: auto;
+
+            select {
+                width: 200px;
+            }
+        }
+    }
+}
+
+
+.breadcrumb-list {
+    padding: 2rem 0;
+    margin-bottom: 1.5rem;
+
+    @media(max-width: theme('breakpoints.md', 'value')) {
+        margin-bottom: 0;
+    }
+
+    ul {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+
+        li {
+            margin-#{theme('direction.right','value')}: .75rem;
+            padding-#{theme('direction.right','value')}: .75rem;
+
+            @media(max-width: theme('breakpoints.lg', 'value')) {
+                margin-bottom: .75rem;
+            }
+
+            a {
+                color: theme('color.gray.700');
+                position: relative;
+
+                &::after {
+                    content: "/";
+                    pointer-events: none;
+                    position: absolute;
+                    #{theme('direction.right','value')}: -12px;
+                    top: 2px;
+                }
+            }
+        }
+    }
+}
+
+
+.group-primary {
+    color: theme('color.dark');
+    margin-bottom: 6rem;
+
+    @media(max-width: theme('breakpoints.md', 'value')) {
+        margin-bottom: 4rem;
+    }
+
+    .group-primary__head {
+        margin-bottom: 3rem;
+
+        h3 {
+            font-weight: bold;
+            color: inherit;
+            font-size: theme('font.size.h3');
+            margin-bottom: .5rem;
+            line-height: 32px;
+
+            @media(max-width: theme('breakpoints.md', 'value')) {
+                font-size: theme('font.size.h4');
+                line-height: 28px;
+            }
+        }
+
+        .date {
+            font-weight: 600;
+            color: theme('color.primary');
+        }
+    }
+}
+
+.group-listing {
+    color: theme('color.dark');
+    margin-bottom: 4rem;
+
+    ul {
+        li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+
+            p {
+                margin-bottom: 0;
+                text-transform: uppercase;
+                color: inherit;
+            }
+
+            .icon {
+                margin-#{theme('direction.right','value')}: .75rem;
+                width: 18px;
+                height: 18px;
+            }
+        }
+    }
+}
+
+.group-actions {
+    .btn {
+        text-transform: uppercase;
+        margin-#{theme('direction.right','value')}: 3.5rem;
+    }
+
+    .seat-left {
+        color: theme('color.secondary');
+        font-size: 16px;
+        font-weight: 600;
+        padding: .75rem 0;
+    }
+}
+
+.course-details {
+    @media(max-width: theme('breakpoints.md', 'value')) {
+        margin-bottom: 3rem;
+    }
+
+    h3 {
+        font-size: theme('font.size.h4');
+        color: theme('color.dark');
+        margin-bottom: 1.25rem;
+    }
+
+    p {
+        margin-bottom: 2.5rem;
+        line-height: 28px;
+
+        @media(max-width: theme('breakpoints.md', 'value')) {
+            margin-bottom: 1.5rem;
+        }
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+
+.group-secondary {
+    text-align: center;
+    border: 1px solid theme('color.gray.300');
+    position: sticky;
+    top: 144px;
+
+    .box__body {
+        @media(min-width: theme('breakpoints.xxl', 'value')) {
+            padding: 3rem 6rem;
+        }
+
+        @media(max-width: theme('breakpoints.xxl', 'value')) {
+            padding: 2rem 3rem;
+        }
+
+        h3 {
+            font-size: theme('font.size.h4');
+            color: theme('color.dark');
+            margin-bottom: 2.5rem;
+        }
+    }
+}
+
+.box-profile {
+    .tile {
+        margin-bottom: 0;
+
+        @media(max-width: theme('breakpoints.xl', 'value')) {
+            box-shadow: none;
+        }
+
+        &:hover {
+            box-shadow: none;
+        }
+
+        .tile__body {
+            padding-bottom: 0;
+        }
+    }
+}
+
+.box-actions {
+    display: flex;
+    align-items: center;
+    border-top: 1px solid theme('color.gray.300');
+
+    .btn {
+        background-color: transparent;
+        flex: 0 0 50%;
+        max-width: 50%;
+        border-#{theme('direction.right','value')}: 1px solid theme('color.gray.300');
+        height: 80px;
+        font-size: theme('font.size.medium');
+        text-transform: uppercase;
+        font-weight: 600;
+
+        @media(max-width: theme('breakpoints.xl', 'value')) {
+            height: 50px;
+        }
+
+        &:last-child {
+            border-#{theme('direction.right','value')}: none;
+        }
+
+        svg {
+            fill: theme('color.primary');
+            width: 18px;
+            margin-#{theme('direction.right','value')}: .5rem;
+        }
+
+        .icon--email_1 {
+            width: 28px;
+            height: 28px;
+        }
+    }
+}
+
+
+$card-class: 'card-class';
+
+.#{$card-class} {
+    position: relative;
+    background-color: #fff;
+    border-radius: $theme-radius;
+    width: 100%;
+    transition: all 0.4s;
+    height: 100%;
+    overflow: hidden;
+    padding: 1.25rem;
+    border: 1px solid #E6E6E6;
+    display: flex;
+    flex-direction: column;
+
+    &__media {
+        position: relative;
+        overflow: hidden;
+        border-radius: $media-radius;
+
+        & img {
+            transition: all 0.5s;
+            width: 100%;
+            backface-visibility: hidden;
+            transform: perspective(1000px) rotateY(0deg);
+        }
+    }
+
+    .card-flex-group {
+        font-size: 1rem;
+        gap: .5rem;
+        justify-content: flex-start;
+    }
+
+    &__title {
+        font-size: calc(clamp(1rem, 0.25vw + 0.943rem, 1.286rem));
+        font-weight: 700;
+        color: #000;
+        line-height: 1.3;
+        position: relative;
+        margin-bottom: .75rem;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+
+        a {
+            display: block;
+        }
+
+        @media(max-width: theme('breakpoints.sm', 'value')) {
+            font-size: 14px;
+        }
+
+    }
+
+    &__subtitle {
+        display: block;
+        padding-bottom: .45rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    &__body {
+        padding: 1.25rem 0;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__footer {
+        margin-top: auto;
+        padding-top: 1rem;
+        border-top: 1px solid #EBEBEB;
+
+        .avtar {
+            // width: 45px;
+            // height: 45px;
+            background-color: #f0f0f0;
+        }
+
+        .ratings .icon--rating {
+            margin-#{theme('direction.right','value')}: 5px;
+        }
+    }
+
+    &__btns {
+        .btn {
+            flex: 1;
+        }
+    }
+
+    .price-value {
+        font-size: calc(clamp(1.071rem, 0.318vw + 0.992rem, 1.429rem));
+    }
+
+    .rating {
+        &__media {
+            width: 12px;
+            height: 12px;
+        }
+
+        &__count {
+            font-size: 12px;
+        }
+    }
+
+    &__head {
+        position: relative;
+    }
+
+    &__action {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: .5rem;
+        padding: 1.25rem;
+        background-color: theme('color.primary');
+        color: theme('color.primary-inverse');
+        border-radius: $media-radius;
+        transition: .25s ease-in-out all;
+        backface-visibility: hidden;
+        transform: perspective(1000px) rotateY(-180deg);
+
+        p {
+            color: currentColor;
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .btn {
+            padding: 0.45rem 1.125rem;
+            height: auto;
+            line-height: 1.4;
+        }
+
+        @media(max-width: theme('breakpoints.xl', 'value')) {
+            display: none;
+        }
+    }
+
+    &.is-package {
+
+        .card-class__title {
+            &:before {
+                background-color: theme('color.third');
+            }
+        }
+
+        .label-badge {
+            position: absolute;
+            top: 0;
+            background-color: theme('color.third');
+            font-size: theme('font.size.xs');
+            color: #fff;
+            padding: .25rem 1rem;
+            border-radius: 0 0 theme('radius.1') theme('radius.1');
+        }
+    }
+
+    & .profile-meta {
+        gap: .625rem;
+
+        &__title {
+            font-size: 1rem;
+        }
+
+        &__details {
+            &>p {
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                max-width: 140px;
+            }
+        }
+    }
+
+    .btns-group {
+        gap: .75rem;
+
+        .btn {
+            border-width: 2px;
+            padding: 0 .75rem;
+
+            @media(max-width: theme('breakpoints.md', 'value')) {
+                padding: .25rem .5rem;
+                height: auto;
+                line-height: 1.5;
+                border-width: 1px;
+            }
+        }
+    }
+
+    .card-flex-group {
+        margin-bottom: .75rem;
+        font-size: 13px;
+        min-height: 20px;
+    }
+
+    .card-element {
+        margin-bottom: .875rem;
+        font-size: 12px;
+        margin-top: auto;
+    }
+
+    .card-badge.badge {
+        padding: .325rem .5rem;
+        text-transform: uppercase;
+        font-size: 11px;
+        font-weight: 700;
+        border-radius: 3px;
+        border: none;
+    }
+
+    .badge--off {
+        padding: .375rem .625rem;
+        text-transform: uppercase;
+        font-size: 13px;
+        font-weight: 700;
+        border-radius: 5px;
+        border: none;
+        position: absolute;
+        bottom: 10px;
+        #{theme('direction.left','value')}: 10px;
+        color: theme('color.primary');
+        background-color: #FED5D2;
+    }
+
+    @media(max-width: theme('breakpoints.md', 'value')) {
+        padding: .875rem;
+    }
+
+    @media(max-width: theme('breakpoints.sm', 'value')) {
+        .profile-meta {
+            margin-bottom: 1rem;
+        }
+    }
+
+    @media(min-width: theme('breakpoints.xl', 'value')) {
+
+        &:hover &__media {
+            & img {
+                transform: perspective(1000px) rotateY(180deg);
+            }
+        }
+
+        &:hover &__title {
+            a {
+                color: theme('color.primary');
+            }
+        }
+
+        &:hover &__action {
+            transform: perspective(1000px) rotateY(0);
+        }
+
+        &:hover {
+            box-shadow: 0 0 40px #E0E3EC;
+            border-color: #fff;
+        }
+    }
+
+}
+
+$card-share: 'card-share';
+
+.#{$card-share} {
+    position: relative;
+
+    &__trigger {
+        color: theme('color.gray.900');
+
+        svg {
+            fill: currentColor;
+            opacity: 0.4;
+        }
+    }
+
+
+    & .toggle-dropdown__target {
+        #{theme('direction.left','value')}: auto;
+        #{theme('direction.right','value')}: 0;
+        z-index: 1;
+    }
+
+
+}
+
+
+
+$card-element: 'card-element';
+
+.#{$card-element} {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .625rem;
+
+    &__item {
+        position: relative;
+
+        &:not(:last-child) {
+            padding-#{theme('direction.right','value')}: .625rem;
+
+            &:after {
+                position: absolute;
+                #{theme('direction.right','value')}: 0;
+                top: 1px;
+                content: "";
+                width: 1px;
+                height: 14px;
+                background-color: currentColor;
+            }
+        }
+
+        @media(max-width: theme('breakpoints.xl', 'value')) {
+            & {
+                font-size: 0.9rem;
+            }
+
+            &:not(:last-child) {
+                padding-#{theme('direction.right','value')}: 1.25rem;
+            }
+        }
+
+    }
+
+}
+
+
+$card-class-cover: 'card-class-cover';
+
+.#{$card-class-cover} {
+    padding: 0 1rem 2.5rem;
+
+    @media(max-width: theme('breakpoints.sm', 'value')) {
+        & {
+            padding-#{theme('direction.left','value')}: 0;
+            padding-#{theme('direction.right','value')}: 0;
+        }
+    }
+
+}
+
+
+.silder--group-class {
+    .#{$card-class} {
+        border: 1px solid theme('color.gray.200');
+    }
+}
+
+
+$icon-element: 'icon-element';
+
+.#{$icon-element} {
+    @media(max-width: theme('breakpoints.sm', 'value')) {
+        & {
+            font-size: 12px;
+        }
+    }
+}
+
+
+
+$view-panel: 'view-panel';
+
+.#{$view-panel} {
+    position: relative;
+    width: 100%;
+
+    @media(min-width: theme('breakpoints.lg', 'value')) {
+        & {
+            display: grid;
+            grid-column-gap: 80px;
+            grid-row-gap: 40px;
+            grid-template-columns: 1fr 1fr 300px;
+
+            &__large {
+                grid-column-start: 1;
+                grid-column-end: 3;
+
+                h3,
+                h4,
+                h5,
+                h6 {
+                    margin-bottom: 1.5rem;
+                }
+            }
+
+            &__small {
+                grid-column-start: 3;
+                grid-column-end: 4;
+                grid-row-start: 1;
+                grid-row-end: 3;
+            }
+        }
+    }
+
+    @media(max-width: theme('breakpoints.xl', 'value')) {
+        & {
+            grid-column-gap: 60px;
+            grid-template-columns: 1fr 1fr 360px;
+        }
+    }
+
+
+    &__media {
+        border-radius: 0;
+    }
+
+}
+
+.page-title-h1 {
+    font-weight: 700;
+
+    @media(max-width: theme('breakpoints.lg', 'value')) {
+        & {
+            font-size: 1.4rem;
+            margin-top: 1rem;
+        }
+    }
+}
+
+
+
+$class-list: 'class-list';
+
+.#{$class-list} {
+    position: relative;
+    width: 100%;
+    counter-reset: my-sec-counter;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: calc(clamp(1rem, 1.019vw + 0.745rem, 2.143rem));
+
+    @media(max-width: theme('breakpoints.lg', 'value')) {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    &__item {
+        position: relative;
+        border: 1px solid theme('color.gray.200');
+        border-radius: .75rem;
+        padding: calc(clamp(1rem, 1.019vw + 0.745rem, 2.143rem));
+        display: flex;
+        gap: 1rem;
+
+        &:before {
+            --size: 40px;
+            background-color: theme('color.primary');
+            color: theme('color.primary-inverse');
+            font-size: calc(clamp(1rem, 0.255vw + 0.936rem, 1.286rem));
+            font-weight: 700;
+            counter-increment: my-sec-counter;
+            content: counter(my-sec-counter);
+            width: var(--size);
+            height: var(--size);
+            flex: 0 0 var(--size);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .class-card {
+            h5 {
+                font-size: calc(clamp(1rem, 0.127vw + 0.968rem, 1.143rem));
+            }
+
+            p {
+                color: #5D5D5D;
+            }
+        }
+
+        & p {
+            margin-bottom: 0;
+        }
+    }
+
+}
+
+
+
+$view-box: 'view-box';
+
+.#{$view-box} {
+    position: relative;
+    width: 100%;
+    border: 1px solid theme('color.gray.200');
+    min-height: 400px;
+
+    &__head {
+        padding: 2rem;
+        border-bottom: 1px solid theme('color.gray.200');
+    }
+
+    &__body,
+    &__footer {
+        padding: 2rem;
+    }
+
+}
+
+
+$view-list: 'view-list';
+
+.#{$view-list} {
+
+    &__item {
+        padding: .5rem 0;
+        display: flex;
+
+        &:first-child {
+            padding-top: 0;
+        }
+
+        &.is-hurry {
+            color: theme('color.secondary');
+            font-weight: 600;
+        }
+
+        &-label {
+            margin-top: .25rem;
+        }
+    }
+
+}
+
+
+
+$sticky-side-panel: 'sticky-side-panel';
+
+.#{$sticky-side-panel} {
+
+    @media(min-width: theme('breakpoints.md', 'value')) {
+        & {
+            position: sticky;
+            top: 60px;
+            z-index: 1;
+        }
+    }
+
+
+
+}
+
+
+$sharing-view: 'sharing-view';
+
+.#{$sharing-view} {
+
+
+    @media(max-width: theme('breakpoints.lg', 'value')) {
+        & {
+            border: 1px solid theme('color.gray.200');
+            padding: 1rem;
+            margin-bottom: 2.5rem;
+        }
+    }
+
+    & .social--share {
+        & li {
+            a {
+                cursor: pointer;
+                background-color: transparent;
+                border: 1px solid theme('color.gray.200');
+                width: 40px;
+                height: 40px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                @media(min-width: theme('breakpoints.md', 'value')) {
+                    &:hover {
+                        border-color: theme('color.gray.800');
+                    }
+                }
+            }
+        }
+    }
+}

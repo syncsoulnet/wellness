@@ -1,0 +1,308 @@
+.section--hero,
+.section--page-header {
+    border-radius: 0;
+}
+
+.section--cta::before {
+    display: none;
+}
+
+.grid-blocks .cms-block__media .media {
+    background-color: transparent;
+}
+
+.flex-card__footer {
+    flex-direction: column;
+    align-items: center;
+}
+
+.flex-card__footer .btn {
+    min-width: 210px;
+}
+
+.section--cta-block {
+    border-radius: 0;
+    margin: 0;
+
+    .cta-block {
+        margin-top: 0;
+    }
+}
+
+.package-title {
+    background-color: transparent;
+    border-radius: 0;
+}
+
+.section--tutor-steps {
+    border-radius: 0;
+    background: theme('color.dark-blue');
+    color: theme('color.dark-blue-inverse');
+
+    .section__header {
+        h2 {
+            color: currentColor;
+        }
+    }
+}
+
+.article-widget {
+    overflow: hidden;
+}
+
+.course-media .course-preview__action span,
+.course-preview__action span {
+    margin: 2rem;
+}
+
+.grid-blocks .cms-block__media .media {
+    border-radius: 0;
+}
+
+.avtar-elements {
+    left: 1rem;
+    right: 1rem;
+}
+
+.btn,
+.form input[type="submit"],
+.form input[type="button"],
+.nav-pills .nav-link,
+.sidebar-filters__head,
+.pagination a,
+.pagination button,
+.switch-filter.sorting-action__trigger,
+.filter-dropdown,
+.tabs ul li a,
+.share__target,
+.calendar-timeslots .calendar-time,
+.dropdown__cover,
+.avtar-meta,
+.colum-layout__cell,
+.filter-widget .switch-options {
+    border-radius: calc(clamp(1.143rem, 0.255vw + 1.079rem, 1.429rem)) 0;
+}
+
+.btn.btn--small,
+.badge--curve,
+.tile .rating,
+.card-class .card-badge.badge,
+.footer-list .socials-list li .social-link,
+.content-group .badge,
+.slick-arrow,
+.circle-arrow,
+.gototop,
+.slider-nav .slick-arrow,
+.social--share li span,
+.social--share li a,
+.multilevel-dropdown>ul>li,
+.btn--equal,
+input[type=email],
+input[type=file],
+input[type=number],
+input[type=password],
+input[type=phone],
+input[type=search],
+input[type=text],
+select,
+textarea,
+.switch-group,
+.list-inline label,
+.form--checkout .form-control,
+.selector-switch__control,
+.geo-location__field,
+.comment-panel__trigger,
+.detail-wrapper .offers-ui__target {
+    border-radius: calc(clamp(0.571rem, 0.382vw + 0.476rem, 1rem)) 0;
+}
+
+
+
+.payment-form {
+
+    input[type=email],
+    input[type=file],
+    input[type=number],
+    input[type=password],
+    input[type=phone],
+    input[type=search],
+    input[type=text],
+    select {
+        border-radius: calc(clamp(0.571rem, 0.382vw + 0.476rem, 1rem)) 0;
+    }
+
+    textarea {
+        border-radius: calc(clamp(0.571rem, 0.382vw + 0.476rem, 1rem)) 0;
+    }
+
+    .choose-file {
+        border-radius: calc(clamp(0.571rem, 0.382vw + 0.476rem, 1rem)) 0;
+    }
+
+
+}
+
+.progressbar-wrapper .rating__progressbar {
+    border-radius: 4px 0;
+}
+
+.main-search {
+    &__field {
+
+        .select2-container .select2-selection--single,
+        input[type="text"] {
+            border-radius: calc(clamp(1.429rem, 0.637vw + 1.269rem, 2.143rem)) 0;
+        }
+    }
+}
+
+.tile {
+    border-radius: calc(clamp(1.786rem, 1.592vw + 1.388rem, 3.571rem)) 0;
+
+    &__head {
+        .tile__media {
+            border-radius: calc(clamp(1.786rem, 1.592vw + 1.388rem, 3.571rem)) 0;
+        }
+    }
+
+    &__body,
+    &__action-btn {
+        border-radius: calc(clamp(1.429rem, 0.637vw + 1.269rem, 2.143rem)) 0;
+    }
+}
+
+.section--cta,
+.cta-card,
+.flex-layout-wrapper,
+.stats-wrapper {
+    border-radius: calc(clamp(3.571rem, 3.185vw + 2.775rem, 7.143rem)) 0;
+}
+
+.short-card,
+.grid-blocks .cms-block__media,
+.card-class,
+.blog-card,
+.package-card,
+.package-card::before,
+.calendar--modal .modal-dialog .modal-content,
+.site-form-wrapper,
+.colum-tile,
+.blog-post,
+.stats-listing,
+.flag-wrapper .flag__box,
+.detail-wrapper .profile__media .ratio,
+.box-panel,
+.forum-stat,
+.article,
+.article-widget,
+.article-panel,
+.message-display,
+.iframe-box,
+.course-card .course-media,
+.profile-card,
+.modal .modal-content,
+.table-orders,
+.course-card,
+.page-box,
+.author-box,
+.author-box__media .media,
+.course-preview,
+.preview-video,
+.rating-card,
+.box,
+.page-block__cover,
+.bank-details {
+    border-radius: calc(clamp(1.786rem, 1.592vw + 1.388rem, 3.571rem)) 0;
+}
+
+.short-card__media,
+.blog-post-media,
+.card-class__media,
+.card-class__action,
+.calendar-availablity__col,
+.social-share .dropdown-menu,
+.profile-card__body .profile-card__media .avtar,
+.panel-accordion,
+.table--pricing,
+.schedule-calendar,
+.payment-checkout .checkout-panel,
+.summary-layout,
+.payment-panel .table-orders,
+.payment-checkout,
+.coupon-box,
+.drop-action__target,
+.course-layout,
+.dropdown-menu,
+.dummy-video {
+    border-radius: calc(clamp(1.429rem, 0.637vw + 1.269rem, 2.143rem)) 0;
+}
+
+.rounded-4 {
+    border-radius: calc(clamp(1.429rem, 0.637vw + 1.269rem, 2.143rem)) 0 !important;
+}
+
+.stats-panel,
+.media-wrap,
+.cms-media {
+    border-radius: calc(clamp(7.143rem, 6.369vw + 5.551rem, 14.286rem)) 0;
+}
+
+.inline-tabs ul li .inline-tabs-link,
+.inline-tabs ul li a,
+.payment-summary,
+.apply-coupon,
+.coupon-applied {
+    border-radius: calc(clamp(1.143rem, 0.255vw + 1.079rem, 1.429rem)) 0;
+}
+
+.hero-form,
+.step-card,
+.site-card,
+.cta-block,
+.why-panel,
+.grey-wrapper,
+.contact-wrapper,
+.payment-panel {
+    border-radius: calc(clamp(3.571rem, 3.185vw + 2.775rem, 7.143rem)) 0;
+}
+
+.section.bg-gradiant.section--contact-cta {
+    position: relative;
+    background: none;
+
+    .container {
+        position: relative;
+        z-index: 2;
+    }
+
+    &::after {
+        content: "";
+        background-color: theme('color.primary');
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: 0;
+        opacity: .15;
+    }
+}
+
+.section--tutor-steps {
+    padding-bottom: calc(clamp(2.857rem, 1.911vw + 2.379rem, 5rem));
+}
+
+.client-testimonail,
+.card-form,
+.flex-card,
+.flex-card::before {
+    border-radius: calc(clamp(2.857rem, 2.548vw + 2.22rem, 5.714rem)) 0;
+}
+
+.why-panel {
+    background: theme('color.dark-blue');
+    color: theme('color.dark-blue-inverse');
+
+    .counter-card {
+        border-color: theme('color.primary');
+    }
+}

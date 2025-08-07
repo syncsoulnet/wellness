@@ -1,0 +1,582 @@
+@media(min-width:1199px) {
+    body.payment {
+        background-color: theme('color.gray.100');
+    }
+}
+
+.payment-page {
+    height: 100vh;
+    padding: 1.5rem;
+}
+
+.body {
+    padding: 0;
+}
+
+.cc-payment {
+    background: #fff;
+    border: solid 1px #e1dfdf;
+    margin: 0 auto;
+    max-width: 600px;
+    position: relative;
+
+    @media (min-width:576px) {
+        & {
+            min-height: 40rem;
+        }
+    }
+}
+
+.max-scroll {
+    border-bottom: 1px solid theme('color.gray.100');
+    margin-bottom: 2rem;
+}
+
+@media (min-width:576px) {
+    .max-scroll {
+        max-height: 300px;
+        overflow: auto;
+    }
+}
+
+.logo-payment {
+    max-width: 200px;
+    text-align: center;
+    margin: 25px auto;
+}
+
+.logo-payment img,
+.logo-payment svg {
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.reff p {
+    padding: 10px 30px;
+}
+
+.payment-from {
+    border-top: solid 1px #e1dfdf;
+    display: table;
+    width: 100%;
+    padding: 30px;
+}
+
+.payment-from .siteForm label {
+    text-align: #{theme('direction.left','value')};
+    display: block;
+}
+
+.payment-from .siteForm input.type-bg {
+    background: url(images/cc-pay.png) no-repeat right center;
+}
+
+.payment-from .field {
+    margin-bottom: 15px;
+    text-align: #{theme('direction.left','value')};
+}
+
+.cvv {
+    float: #{theme('direction.left','value')}
+}
+
+.ccExpiryMonth,
+.ccExpiryYear {
+    float: #{theme('direction.left','value')};
+}
+
+.expiry-wrapper,
+.ccCvvWrapper {
+    float: #{theme('direction.left','value')};
+}
+
+.ccExpiryYear {
+    margin-#{theme('direction.left','value')}: 20px;
+}
+
+.ccCvvWrapper {
+    width: 205px;
+    margin-#{theme('direction.left','value')}: 50px;
+}
+
+.payment-from .siteForm input.ccCvvBox {
+    width: 119px;
+    margin-#{theme('direction.right','value')}: 10px;
+    float: #{theme('direction.left','value')};
+}
+
+.total-pay {
+    margin-bottom: 10px;
+    color: #000;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.total-pay small {
+    font-size: 13px;
+    color: #333;
+}
+
+@media only screen and (max-width:1199px) {
+    .payment-page {
+        height: auto;
+    }
+
+    .reff {
+        margin: 0;
+    }
+
+    .reff p {
+        text-align: center;
+        padding: 5px 0;
+        margin: 0;
+    }
+
+    .cc-payment {
+        margin: 0 auto;
+        border: none;
+        padding-top: 30px;
+    }
+
+    .logo-payment {
+        margin-top: 0;
+    }
+}
+
+@media only screen and (max-width:500px) {
+
+    .form .btn.btn--large {
+        width: 100%;
+        display: block;
+        text-align: center;
+    }
+}
+
+.label-select {
+    display: block;
+    width: 100%;
+    padding: 20px;
+    padding-#{theme('direction.left','value')}: 60px;
+    background: #e9e8eb;
+    position: relative;
+    margin: 0 0;
+}
+
+.label-select>label {
+    display: block;
+    width: 100%;
+    margin: 0;
+}
+
+.label-select .checkbox,
+.label-select .radio {
+    position: absolute;
+    #{theme('direction.left','value')}: 25px;
+    top: 20px;
+}
+
+.label-select p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.listing-cell {
+    width: 100%;
+    margin: 6px 0 0;
+    display: inline-block;
+}
+
+.listing-cell ul {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.listing-cell ul li {
+    padding-#{theme('direction.right','value')}: 20px;
+    flex-grow: 1;
+}
+
+.listing-cell ul li .boxwhite {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    display: block;
+}
+
+.listing-cell ul li .btn,
+.listing-cell ul li form {
+    margin-top: 14px;
+}
+
+.listing-cell ul li form .btn {
+    margin-top: 0;
+}
+
+.listing-cell ul li form .caption-wraper {
+    display: none;
+}
+
+.listing-cell ul li form .field-set {
+    margin-bottom: 0;
+}
+
+.payments-container-inactive {
+    position: relative;
+}
+
+.payments-container-inactive:before {
+    position: absolute;
+    #{theme('direction.left','value')}: 0;
+    #{theme('direction.right','value')}: 0;
+    top: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.9);
+    content: "";
+    z-index: 1;
+}
+
+.form .field_label {
+    display: block;
+    width: 100%;
+}
+
+@media (max-width:theme('breakpoints.md', 'value')) {
+
+    .label-select {
+        padding: 15px 15px 15px 15px;
+    }
+
+    .label-select label h6 {
+        padding-#{theme('direction.left','value')}: 30px;
+    }
+
+    .label-select .checkbox,
+    .label-select .radio {
+        #{theme('direction.left','value')}: 15px;
+        top: 12px;
+    }
+
+    .listing-cell {
+        margin-top: 15px;
+    }
+
+    .listing-cell ul li .btn {
+        margin-top: 8px;
+    }
+
+}
+
+//NEW CSS FOR PAYMENT 
+
+.checkout-payment {
+    padding: calc(clamp(3.571rem, 3.185vw + 2.775rem, 7.143rem)) 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.payment-panel {
+    background: #fff;
+    box-shadow: 0px 0px 30px #0000001A;
+    border-radius: calc(clamp(0.714rem, 1.274vw + 0.396rem, 2.143rem));
+    max-width: 740px;
+    width: 100%;
+    margin: 0 auto;
+    padding: calc(clamp(1.429rem, 1.592vw + 1.03rem, 3.214rem));
+
+    &__head {
+        text-align: center;
+        padding-bottom: calc(clamp(1.429rem, 1.274vw + 1.11rem, 2.857rem));
+
+        .logo {
+            img {
+                margin: 0 auto;
+                max-height: 80px;
+            }
+        }
+    }
+
+    &__foot {
+        text-align: center;
+        padding-top: calc(clamp(1.429rem, 1.274vw + 1.11rem, 2.857rem));
+    }
+
+    .table--orders {
+        margin: 0;
+    }
+
+    .table-orders {
+        border: 1px solid #E5E2E2;
+        border-radius: calc(clamp(0.714rem, 0.318vw + 0.635rem, 1.071rem));
+        overflow: hidden;
+
+        table {
+            thead {
+                display: block;
+                width: 100%;
+
+                @media (max-width:theme('breakpoints.md', 'value')) {
+                    display: none;
+                }
+
+                tr {
+                    display: table;
+                    width: 100%;
+                    table-layout: fixed;
+
+                    th {
+                        padding: calc(clamp(1rem, 0vw + 1rem, 1rem));
+
+                        &:first-child {
+                            width: 90px;
+                        }
+
+                    }
+                }
+            }
+
+            tbody {
+                display: block;
+                max-height: 400px;
+                overflow: auto;
+                width: 100%;
+
+                tr {
+                    @media (min-width:theme('breakpoints.md', 'value')) {
+                        display: table;
+                        width: 100%;
+                        table-layout: fixed;
+                    }
+
+                }
+            }
+
+            th {
+                font-weight: 600;
+                background-color: #F5F6F9;
+                text-align: #{theme('direction.left','value')};
+                border-bottom-color: #E5E2E2;
+            }
+
+            tr {
+
+                &:last-child {
+                    td {
+                        border: none;
+                    }
+                }
+            }
+
+
+            td {
+                vertical-align: middle;
+                padding: calc(clamp(0.714rem, 0.892vw + 0.491rem, 1.714rem)) calc(clamp(1rem, 0vw + 1rem, 1rem));
+
+                @media (max-width:theme('breakpoints.md', 'value')) {
+                    padding: .5rem 0;
+                }
+
+                @media (min-width:theme('breakpoints.md', 'value')) {
+                    &:first-child {
+                        width: 90px;
+                    }
+                }
+
+            }
+
+        }
+
+        .row-num {
+            width: 28px;
+            height: 28px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            color: theme('color.primary');
+            background-color: #fff;
+            position: relative;
+
+            &::after {
+                content: "";
+                background-color: currentColor;
+                opacity: .15;
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 0;
+                bottom: 0;
+                border-radius: 50%;
+            }
+        }
+    }
+}
+
+.bank-details {
+    background-color: #F5F6F9;
+    border-radius: calc(clamp(0.714rem, 0.637vw + 0.555rem, 1.429rem));
+    padding: calc(clamp(1.429rem, 0.955vw + 1.19rem, 2.5rem));
+    text-align: center;
+    margin-bottom: calc(clamp(1.429rem, 1.274vw + 1.11rem, 2.857rem));
+
+    p {
+        margin: 0;
+        font-size: calc(clamp(1rem, 0.127vw + 0.968rem, 1.143rem));
+    }
+
+    .banking-info {
+        padding-top: calc(clamp(0.714rem, 0.955vw + 0.475rem, 1.786rem));
+    }
+}
+
+.row:last-child {
+    .form-group {
+        margin-bottom: 0;
+    }
+}
+
+.payment-form {
+    .form-group {
+        margin-bottom: calc(clamp(1rem, 1.019vw + 0.745rem, 2.143rem));
+
+        &-label {
+            display: block;
+            margin-bottom: .375rem;
+            font-size: calc(clamp(1rem, 0.127vw + 0.968rem, 1.143rem));
+            font-weight: 600;
+        }
+    }
+
+    input[type=email],
+    input[type=file],
+    input[type=number],
+    input[type=password],
+    input[type=phone],
+    input[type=search],
+    input[type=text],
+    select {
+        border-radius: 10px;
+
+        @media (min-width:theme('breakpoints.md', 'value')) {
+            height: 50px;
+            line-height: 100%;
+        }
+    }
+
+    input[type=file] {
+        height: auto;
+        padding: 15px;
+
+        @media (max-width:theme('breakpoints.md', 'value')) {
+            padding: 6px 10px;
+        }
+    }
+
+    textarea {
+        border-radius: 10px;
+    }
+
+    .choose-file {
+        position: relative;
+        height: 50px;
+        border: 1px solid #d9d9d9;
+        padding: .625rem 1.125rem;
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+        border-radius: 10px;
+
+        &__label {
+            background: #E4E6EB;
+            border-radius: 5px;
+            padding: 5px 10px;
+        }
+
+        @media (min-width:theme('breakpoints.md', 'value')) {
+            height: 50px;
+            border-radius: 10px;
+        }
+
+        input[type=file] {
+            position: absolute;
+            opacity: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            top: 0;
+        }
+    }
+
+    input[type="submit"],
+    input[type="button"] {
+        margin: 0 auto;
+        display: block;
+    }
+}
+
+.payment-order-details {
+    display: flex;
+    justify-content: center;
+    gap: 1rem 0;
+}
+
+.form-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+
+    .btn {
+        min-width: 150px;
+    }
+}
+
+.order-info {
+    padding: 0 calc(clamp(1.429rem, 2.548vw + 0.792rem, 4.286rem));
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+    flex: 0 0 50%;
+    max-width: 50%;
+
+    &:not(:last-child) {
+        border-#{theme('direction.right','value')}: 1px solid #E5E2E2;
+    }
+
+    span {
+        display: block;
+        text-align: center;
+    }
+
+    &__label {
+        font-size: calc(clamp(1rem, 0.127vw + 0.968rem, 1.143rem));
+    }
+
+    &__value {
+        font-size: calc(clamp(1.286rem, 0.255vw + 1.222rem, 1.571rem));
+        font-weight: 700;
+    }
+}
+
+.checkout-thanku {
+    text-align: center;
+    margin-bottom: calc(clamp(0.714rem, 0.637vw + 0.555rem, 1.429rem));
+
+    &__media {
+        @media (max-width:theme('breakpoints.md', 'value')) {
+            max-width: 100px;
+            margin: 0 auto;
+        }
+    }
+
+    h4 {
+        font-size: calc(clamp(1.429rem, 0.764vw + 1.237rem, 2.286rem));
+        font-weight: 500;
+        margin-bottom: calc(clamp(0.714rem, 0.637vw + 0.555rem, 1.429rem));
+    }
+
+    img {
+        margin: 0 auto;
+    }
+}
